@@ -28,3 +28,33 @@ O projeto possui versões desenvolvidas anteriormente, mas o código executável
 Gustavo Oliveira — [Demoonsz](https://github.com/Demoonsz).
 
 Parte do portfólio de tecnologia e desenvolvimento de aplicações web.
+
+## Abordagem do projeto
+
+O Fluxo explora uma visão ampla da organização financeira: acompanhar compromissos, planejar despesas futuras e visualizar movimentações em uma mesma aplicação.
+
+Diferentemente do Finance Manager, que prioriza lançamentos guiados e uma visão mensal simplificada, o Fluxo investiga uma experiência de gerenciamento mais abrangente.
+
+## Próximos passos propostos
+
+- Publicar uma versão executável e identificar os recursos presentes nela.
+- Documentar o modelo de dados, cartões e parcelas.
+- Testar cálculos, fechamento de faturas e transições de mês.
+- Validar a importação de extratos e a restauração de backups.
+
+## Limitações
+
+Trata-se de um projeto de organização pessoal, não de um serviço bancário. Integrações automáticas com instituições financeiras não estão confirmadas.
+
+## Feedback
+
+Sugestões e problemas podem ser registrados em [Issues](https://github.com/Demoonsz/fluxo/issues). Ao relatar um problema, informe a versão utilizada, o ambiente, os passos para reproduzir e o resultado esperado. Não inclua dados pessoais ou credenciais.
+
+## Outros projetos do portfólio
+
+- [Entre Lugares](https://github.com/Demoonsz/entre-lugares)
+- [OpenCore Interativo](https://github.com/Demoonsz/opencore-interativo)
+- [Meu Caderno](https://github.com/Demoonsz/caderno)
+- [Finance Manager](https://github.com/Demoonsz/finance-manager)
+
+[Perfil de Gustavo Oliveira no GitHub](https://github.com/Demoonsz)
